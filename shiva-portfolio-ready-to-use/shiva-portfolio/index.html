@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Shiva Mukkala — Cloud, DevOps and AI engineering portfolio.">
+  <title>Shiva Mukkala | Cloud, DevOps & AI Engineering</title>
+  <style>
+    :root{--bg:#0b1020;--panel:#121a2e;--panel2:#17223a;--text:#eef3ff;--muted:#a8b4cc;--line:#293653;--accent:#7dd3fc;--accent2:#a7f3d0;--gold:#fcd38d}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:radial-gradient(circle at 80% 0%,#18284a 0,transparent 34%),var(--bg);color:var(--text);font:16px/1.65 Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif}
+    a{color:inherit;text-decoration:none} a:hover{color:var(--accent)} .wrap{width:min(1120px,92%);margin:auto}
+    header{position:sticky;top:0;z-index:10;background:#0b1020df;backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+    nav{height:70px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:800;letter-spacing:.3px}.brand span{color:var(--accent)}
+    .navlinks{display:flex;gap:22px;color:var(--muted);font-size:.92rem}.menu{display:none}
+    .hero{padding:92px 0 72px;display:grid;grid-template-columns:1.5fr .8fr;gap:48px;align-items:center}
+    .eyebrow{color:var(--accent2);font-weight:700;text-transform:uppercase;letter-spacing:2px;font-size:.78rem}
+    h1{font-size:clamp(2.6rem,6vw,4.8rem);line-height:1.05;letter-spacing:-2px;margin:18px 0}
+    h1 span{color:var(--accent)} .lead{font-size:1.15rem;color:var(--muted);max-width:680px}
+    .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{padding:11px 17px;border-radius:10px;border:1px solid var(--line);font-weight:700}.primary{background:var(--accent);color:#07111f;border-color:var(--accent)}.secondary{background:var(--panel)}
+    .hero-card{padding:25px;border:1px solid var(--line);background:linear-gradient(145deg,#172541,#10182a);border-radius:20px;box-shadow:0 20px 70px #0004}
+    .hero-card h3{margin:0 0 14px}.focus{display:flex;gap:12px;padding:12px 0;border-top:1px solid var(--line)}.focus b{display:block}.focus small{color:var(--muted)}
+    section{padding:66px 0;border-top:1px solid #1e2a43}.section-head{margin-bottom:28px}.section-head p{color:var(--muted);max-width:720px}.kicker{color:var(--accent);font-weight:800;font-size:.78rem;letter-spacing:1.6px;text-transform:uppercase}
+    h2{font-size:clamp(1.8rem,4vw,2.7rem);line-height:1.15;margin:8px 0}
+    .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:23px}.card h3{margin:8px 0}.card p{color:var(--muted);margin:8px 0 14px}.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:14px}.tag{font-size:.78rem;padding:4px 9px;border-radius:20px;background:#1c2b47;color:#c7dcf5;border:1px solid #2b4166}
+    .status{font-size:.72rem;text-transform:uppercase;letter-spacing:.7px;font-weight:800;color:var(--accent2)}.status.planned{color:var(--gold)}.status.progress{color:#c4b5fd}
+    .three{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.skill{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:19px}.skill h3{margin:0 0 8px}.skill p{color:var(--muted);font-size:.94rem;margin:0}
+    .timeline{display:grid;gap:12px}.item{padding:17px 20px;border-left:3px solid var(--accent);background:var(--panel);border-radius:0 12px 12px 0}.item p{color:var(--muted);margin:5px 0}
+    .callout{padding:25px;border:1px solid #35516b;background:linear-gradient(120deg,#14263b,#122b31);border-radius:18px}
+    footer{padding:35px 0;color:var(--muted);border-top:1px solid var(--line);font-size:.9rem}.contact{display:flex;gap:12px;flex-wrap:wrap}
+    @media(max-width:760px){.hero{grid-template-columns:1fr;padding-top:60px}.grid,.three{grid-template-columns:1fr}.navlinks{display:none}.menu{display:block;color:var(--muted)}h1{letter-spacing:-1px}}
+  </style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+  <a class="brand" href="#">SHIVA<span>.</span></a>
+  <div class="navlinks"><a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#approach">Approach</a><a href="#contact">Contact</a></div>
+  <a class="menu" href="#contact">Get in touch ↗</a>
+</nav></div></header>
+<main>
+  <div class="wrap hero">
+    <div>
+      <div class="eyebrow">Cloud • DevOps • Applied AI</div>
+      <h1>Building reliable cloud platforms and <span>practical AI solutions.</span></h1>
+      <p class="lead">I’m Shiva Mukkala. I work across cloud and DevOps engineering, and I’m developing practical AI solutions using Python, APIs, retrieval-augmented generation and agent-based workflows.</p>
+      <div class="actions">
+        <a class="btn primary" href="#projects">Explore my projects ↓</a>
+        <a class="btn secondary" href="#contact">Contact me</a>
+      </div>
+    </div>
+    <aside class="hero-card">
+      <h3>What I bring</h3>
+      <div class="focus"><span>☁️</span><div><b>Cloud & DevOps</b><small>Infrastructure, automation and delivery pipelines</small></div></div>
+      <div class="focus"><span>🤖</span><div><b>AI Engineering</b><small>RAG applications, APIs and agentic systems</small></div></div>
+      <div class="focus"><span>🧭</span><div><b>AI Consulting & Adoption</b><small>Use-case discovery, solution design and PoCs</small></div></div>
+    </aside>
+  </div>
+
+  <section id="about"><div class="wrap">
+    <div class="section-head"><div class="kicker">About</div><h2>Technology grounded in real problems.</h2>
+      <p>My focus is connecting engineering with practical outcomes: dependable infrastructure, repeatable deployments and AI-enabled workflows that solve clearly defined business problems. I value understandable architecture, testing, security and evidence over technology for its own sake.</p>
+    </div>
+    <div class="callout"><b>Portfolio principle</b><p style="margin:6px 0 0;color:var(--muted)">Every project should explain the problem, architecture, decisions, implementation status, tests and next steps. The status labels below are intentional: completed work is separated from work in progress and future learning builds.</p></div>
+  </div></section>
+
+  <section id="projects"><div class="wrap">
+    <div class="section-head"><div class="kicker">Selected work</div><h2>Projects & case studies</h2><p>A snapshot of practical work and defined project concepts. Replace the repository and demo placeholders with public links when each project is ready to share.</p></div>
+    <div class="grid">
+      <article class="card"><div class="status progress">In progress · AI engineering</div><h3>Cloud AI Knowledge Assistant</h3><p>A FastAPI-based knowledge assistant proof of concept exploring retrieval-augmented generation for support-ticket and knowledge-base use cases. Includes an API, Swagger documentation and an initial automated test suite.</p><b>Evidence:</b> <span style="color:var(--muted)">FastAPI/uvicorn API runs; 4 pytest checks passed in the recorded test run.</span><div class="tags"><span class="tag">Python</span><span class="tag">FastAPI</span><span class="tag">RAG</span><span class="tag">Ollama</span><span class="tag">pytest</span></div></article>
+      <article class="card"><div class="status">Architecture & data model defined</div><h3>Incident Report Platform</h3><p>An AI-assisted health, safety and environment reporting platform concept. The documented design covers role-based portals, incident lifecycle, structured data and controlled AI suggestions, with deterministic escalation for safety-critical decisions.</p><b>Current scope:</b> <span style="color:var(--muted)">Architecture and data model documented; application implementation remains to be completed.</span><div class="tags"><span class="tag">React planned</span><span class="tag">FastAPI planned</span><span class="tag">SQLite → PostgreSQL</span><span class="tag">AI guardrails</span></div></article>
+      <article class="card"><div class="status progress">Website built · chatbot development</div><h3>AI Undecided — Website Assistant</h3><p>A visitor-facing AI assistant concept for an AI assessment website. The intended experience helps visitors understand AI opportunities and explore suitable solution directions. The chatbot implementation and evaluation are separate delivery milestones.</p><b>Focus:</b> <span style="color:var(--muted)">Visitor experience, knowledge grounding, safe responses and useful lead qualification.</span><div class="tags"><span class="tag">Website integration</span><span class="tag">RAG</span><span class="tag">FastAPI</span><span class="tag">Evaluation</span></div></article>
+      <article class="card"><div class="status">Completed learning projects</div><h3>AWS Cloud Infrastructure Labs</h3><p>Hands-on cloud portfolio work covering EC2, private MySQL RDS connectivity and a highly available two-tier architecture, alongside AWS capstone assignments.</p><b>Focus:</b> <span style="color:var(--muted)">Cloud fundamentals, network boundaries, infrastructure design and deployment evidence.</span><div class="tags"><span class="tag">AWS</span><span class="tag">EC2</span><span class="tag">RDS</span><span class="tag">Networking</span></div></article>
+      <article class="card"><div class="status">Portfolio learning track</div><h3>Azure & Infrastructure as Code</h3><p>Azure practical work and a growing infrastructure-as-code learning track. Individual repository evidence should be linked to show exactly which exercises and deployments are complete.</p><div class="tags"><span class="tag">Azure</span><span class="tag">Terraform</span><span class="tag">Ansible</span><span class="tag">Git</span></div></article>
+      <article class="card"><div class="status planned">Planned build · agentic AI</div><h3>Tool-Using AI Operations Agent</h3><p>A planned agent that can interpret an operational request, retrieve approved runbook information, call read-only tools and produce a proposed action plan for human review. No production automation is claimed.</p><div class="tags"><span class="tag">LangGraph / Agents SDK</span><span class="tag">MCP</span><span class="tag">Human approval</span><span class="tag">Tracing & evals</span></div></article>
+    </div>
+  </div></section>
+
+  <section id="skills"><div class="wrap">
+    <div class="section-head"><div class="kicker">Technical toolkit</div><h2>Skills & technologies</h2><p>Grouped by engineering area. The list reflects a mix of hands-on experience and active development; it is not a claim of expert-level proficiency in every tool.</p></div>
+    <div class="three">
+      <div class="skill"><h3>☁️ Cloud & DevOps</h3><p>AWS, Azure, Linux, Docker, Git, GitHub Actions, CI/CD concepts, Terraform and Ansible learning, cloud networking and infrastructure fundamentals.</p></div>
+      <div class="skill"><h3>🧠 AI Engineering</h3><p>Python, FastAPI, LLM APIs, prompt design, RAG fundamentals, embeddings and vector-search concepts, Ollama, API testing and pytest.</p></div>
+      <div class="skill"><h3>🧩 Agentic AI & LLMOps</h3><p>Learning focus: LangGraph, OpenAI Agents SDK, MCP, multi-agent patterns, tool calling, human-in-the-loop controls, tracing and evaluation.</p></div>
+      <div class="skill"><h3>🔐 Security & Reliability</h3><p>DevSecOps concepts, secure configuration, least privilege, test automation, input validation, controlled AI actions and operational troubleshooting.</p></div>
+      <div class="skill"><h3>🛠️ Development</h3><p>Python, REST APIs, FastAPI, basic Flask, SQL/SQLite, Git workflows, structured documentation and automated tests.</p></div>
+      <div class="skill"><h3>📐 Consulting & Delivery</h3><p>Problem discovery, use-case assessment, solution options, PoC planning, architecture communication, technical documentation and adoption considerations.</p></div>
+    </div>
+  </div></section>
+
+  <section id="approach"><div class="wrap">
+    <div class="section-head"><div class="kicker">How I work</div><h2>From problem to demonstrable solution.</h2></div>
+    <div class="timeline">
+      <div class="item"><b>01 · Understand</b><p>Clarify the user, business problem, constraints, risks and what success should look like.</p></div>
+      <div class="item"><b>02 · Design</b><p>Compare practical options and document architecture, data flow, security and operational considerations.</p></div>
+      <div class="item"><b>03 · Build & test</b><p>Develop a focused proof of concept, automate checks and test normal, edge and failure scenarios.</p></div>
+      <div class="item"><b>04 · Explain & improve</b><p>Present a clear demo, evidence, limitations, evaluation results and a realistic roadmap to production.</p></div>
+    </div>
+  </div></section>
+
+  <section id="contact"><div class="wrap">
+    <div class="section-head"><div class="kicker">Contact</div><h2>Let’s discuss a practical technology challenge.</h2><p>I’m interested in opportunities across Cloud/DevOps Engineering, AI Engineering and AI Consulting / Adoption.</p></div>
+    <div class="contact">
+      <!-- Replace the placeholder links below with your real contact details before publishing. -->
+      <a class="btn primary" href="mailto:REPLACE-WITH-YOUR-EMAIL">Email me</a>
+      <a class="btn secondary" href="https://github.com/REPLACE-WITH-YOUR-GITHUB" target="_blank" rel="noreferrer">GitHub ↗</a>
+      <a class="btn secondary" href="https://www.linkedin.com/in/REPLACE-WITH-YOUR-LINKEDIN" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+    </div>
+    <p style="color:var(--muted);font-size:.85rem;margin-top:16px">Before publishing: replace the email, GitHub and LinkedIn placeholders; add verified repository/demo links; remove any technology you cannot confidently discuss.</p>
+  </div></section>
+</main>
+<footer><div class="wrap">© <span id="year"></span> Shiva Mukkala · Cloud, DevOps & Applied AI <span style="float:right">Built as a lightweight, responsive static website.</span></div></footer>
+<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+</body></html>
