@@ -11,7 +11,13 @@
     a{color:inherit;text-decoration:none} a:hover{color:var(--accent);text-decoration:underline} a:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:4px} .wrap{width:min(1120px,92%);margin:auto}
     header{position:sticky;top:0;z-index:10;background:#ffffffeb;backdrop-filter:blur(14px);box-shadow:0 0 0 1px rgba(0,0,0,.08),0 2px 4px rgba(0,0,0,.08)}
     nav{height:70px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:800;letter-spacing:.3px}.brand span{color:var(--accent)}
-    .navlinks{display:flex;gap:22px;color:var(--muted);font-size:.92rem}.menu{display:none}
+    .navlinks{display:flex;gap:22px;color:var(--muted);font-size:.92rem}
+    .menu-toggle{display:none;flex-direction:column;align-items:center;justify-content:center;gap:5px;width:44px;height:44px;padding:0;flex-shrink:0;background:var(--panel);border:1px solid var(--line);border-radius:10px;cursor:pointer}
+    .menu-toggle:hover{border-color:var(--accent)}
+    .menu-toggle span{display:block;width:20px;height:2px;border-radius:2px;background:var(--text);transition:transform .2s ease,opacity .2s ease}
+    .menu-toggle[aria-expanded="true"] span:nth-child(1){transform:translateY(7px) rotate(45deg)}
+    .menu-toggle[aria-expanded="true"] span:nth-child(2){opacity:0}
+    .menu-toggle[aria-expanded="true"] span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
     .hero{padding:92px 0 72px;display:grid;grid-template-columns:1.5fr .8fr;gap:48px;align-items:center}
     .eyebrow{color:var(--accent2);font-weight:700;text-transform:uppercase;letter-spacing:2px;font-size:.78rem}
     h1{font-size:clamp(2.6rem,6vw,4.8rem);line-height:1.05;letter-spacing:-2px;margin:18px 0}
@@ -33,29 +39,35 @@
     .contact .btn.secondary{background:var(--panel);color:var(--accent)}
     .contact .btn.secondary:hover{background:#eef6fc;color:#004182}
     @media(max-width:1000px){.three{grid-template-columns:repeat(2,1fr)}.hero{grid-template-columns:1fr;gap:32px;padding:64px 0 48px}.hero-card{max-width:560px}}
-    @media(max-width:760px){.grid{grid-template-columns:1fr}.navlinks{display:none}.menu{display:block;color:var(--muted);font-size:.92rem;white-space:nowrap}h1{letter-spacing:-1px}
+    @media(max-width:760px){.grid{grid-template-columns:1fr}h1{letter-spacing:-1px}
+      .menu-toggle{display:inline-flex}
+      .navlinks{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;padding:6px 0;background:#ffffff;border-bottom:1px solid var(--line);box-shadow:0 8px 16px #00000014;font-size:1rem}
+      .navlinks.open{display:flex}
+      .navlinks a{padding:13px 4%;color:var(--text);font-weight:600}
+      .navlinks a:hover,.navlinks a:focus-visible{background:var(--panel2);color:var(--accent);text-decoration:none}
       nav{height:auto;min-height:64px;padding:12px 0;flex-wrap:wrap}.brand{font-size:.92rem;line-height:1.3}
       section{padding:44px 0}.section-head{margin-bottom:20px}.three{grid-template-columns:1fr}
       .actions .btn,.contact .btn{flex:1 1 160px;text-align:center;justify-content:center}}
     @media(max-width:480px){.wrap{width:92%}h1{font-size:2.1rem;line-height:1.15}h2{font-size:1.6rem}.lead{font-size:1.02rem}
-      .card,.skill,.hero-card,.callout{padding:18px}.tag{font-size:.72rem}.menu{font-size:.85rem}.brand{font-size:.85rem}
+      .card,.skill,.hero-card,.callout{padding:18px}.tag{font-size:.72rem}.brand{font-size:.85rem}
       .btn{padding:10px 14px}.focus{gap:10px}}
   </style>
 </head>
 <body>
 <header><div class="wrap"><nav>
   <a class="brand" href="#">SHIVA SHANMUKHI MUKKALA<span></span></a>
-  <div class="navlinks"><a href="#about">About</a><a href="#projects">Projects</a><a href="#approach">Approach</a><a href="#contact">Contact</a></div>
-  <a class="menu" href="#contact">Get in touch ↗</a>
+  <div class="navlinks" id="site-menu"><a href="#about">About</a><a href="#projects">Projects</a><a href="#approach">Approach</a><a href="#contact">Contact</a></div>
+  <button class="menu-toggle" type="button" aria-label="Open menu" aria-controls="site-menu" aria-expanded="false"><span></span><span></span><span></span></button>
 </nav></div></header>
 <main>
   <div class="wrap hero">
     <div>
       <div class="eyebrow">Cloud • DevOps • Applied AI</div>
       <h1>Building reliable cloud platforms and <span>practical AI solutions.</span></h1>
-      <p class="lead">I’m Shiva Mukkala. I work across cloud and DevOps engineering, and I’m developing practical AI solutions using Python, APIs, retrieval-augmented generation and agent-based workflows.</p>
+      <p class="lead">I’m Shiva Mukkala, a Cloud and DevOps Engineer developing practical AI solutions. My work brings together cloud infrastructure, automation, Python-based applications, retrieval-augmented generation and emerging agentic AI workflows to address real engineering and business challenges.</p>
       <div class="actions">
         <a class="btn secondary" href="#projects">Explore my projects ↓</a>
+        <a class="btn secondary" href="Shiva_Mukkala_CV.pdf" target="_blank" rel="noopener" title="Open my CV (PDF)">Resume</a>
         <a class="btn primary" href="mailto:shivasmukkala@gmail.com?subject=Portfolio%20enquiry" title="Send Shiva an email">Contact me</a>
       </div>
     </div>
@@ -68,10 +80,14 @@
   </div>
 
   <section id="about"><div class="wrap">
-    <div class="section-head"><div class="kicker">About</div><h2>Technology grounded in real problems.</h2>
-      <p>My focus is connecting engineering with practical outcomes: dependable infrastructure, repeatable deployments and AI-enabled workflows that solve clearly defined business problems. I value understandable architecture, testing, security and evidence over technology for its own sake.</p>
+    <div class="section-head"><div class="kicker">About</div><h2>Bridging Cloud Engineering, DevOps and Applied AI</h2>
+      <p>I’m a Cloud and DevOps Engineer with experience in cloud infrastructure, automation, CI/CD and application delivery across AWS and Azure. My current focus is expanding this engineering foundation into AI engineering and consulting, exploring how technologies such as Python, APIs, retrieval-augmented generation (RAG) and agent-based workflows can solve practical business and operational challenges.
+
+I’m particularly interested in the intersection of cloud platforms, software delivery and AI - from building reliable infrastructure and automating engineering processes to designing intelligent applications that make information and workflows more accessible.
+
+My approach is grounded in understanding the problem first, choosing appropriate technologies and building solutions that are secure, testable, maintainable and supported by clear evidence.</p>
     </div>
-    <div class="callout"><b>Portfolio principle</b><p style="margin:6px 0 0;color:var(--muted)">Every project should explain the problem, architecture, decisions, implementation status, tests and next steps. The status labels below are intentional: completed work is separated from work in progress and future learning builds.</p></div>
+    <div class="callout"><b>**Engineering approach**</b><p style="margin:6px 0 0;color:var(--muted)">I believe good engineering is about more than implementing technology. It starts with understanding the problem, making informed design decisions and building solutions that can be tested, explained and improved. Across my projects, I aim to demonstrate not only what I build, but why I chose a particular approach, what has been implemented and where further development is needed.</p></div>
   </div></section>
 
   <section id="projects"><div class="wrap">
@@ -101,13 +117,38 @@
     <div class="contact">
       <a class="btn primary" href="mailto:shivasmukkala@gmail.com?subject=Portfolio%20enquiry" title="Send Shiva an email" aria-label="Email Shiva Mukkala">✉️ Email me</a>
       <a class="btn secondary" href="https://github.com/shivasmukkala" target="_blank" rel="noreferrer" title="Open GitHub profile">GitHub ↗</a>
-      <a class="btn secondary" href="https://www.linkedin.com/in/shivasmukkala" target="_blank" rel="noreferrer" title="Open LinkedIn profile">LinkedIn ↗</a>
+      <a class="btn secondary" href="https://www.linkedin.com/in/03shiva" target="_blank" rel="noreferrer" title="Open LinkedIn profile">LinkedIn ↗</a>
     </div>
     </div></section>
 </main>
 <footer><div class="wrap">© <span id="year"></span> Shiva Mukkala. <i>All rights reserved.</i></div></footer>
 <script>
   document.getElementById('year').textContent=new Date().getFullYear();
+  // Mobile navigation: toggle the section menu and close it after selection.
+  (function () {
+    var toggle = document.querySelector('.menu-toggle');
+    var menu = document.getElementById('site-menu');
+    function setOpen(open) {
+      menu.classList.toggle('open', open);
+      toggle.setAttribute('aria-expanded', String(open));
+      toggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    }
+    toggle.addEventListener('click', function () {
+      setOpen(!menu.classList.contains('open'));
+    });
+    menu.querySelectorAll('a').forEach(function (link) {
+      link.addEventListener('click', function () { setOpen(false); });
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && menu.classList.contains('open')) {
+        setOpen(false);
+        toggle.focus();
+      }
+    });
+    window.addEventListener('resize', function () {
+      if (window.innerWidth > 760) setOpen(false);
+    });
+  })();
   // On refresh, start at the top instead of restoring a partial scroll position.
   if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
   window.addEventListener('load', function () {
