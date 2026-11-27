@@ -6,34 +6,46 @@
   <meta name="description" content="Shiva Mukkala — Cloud, DevOps and AI engineering portfolio.">
   <title>Shiva Mukkala | Cloud, DevOps & AI Engineering</title>
   <style>
-    :root{--bg:#0b1020;--panel:#121a2e;--panel2:#17223a;--text:#eef3ff;--muted:#a8b4cc;--line:#293653;--accent:#7dd3fc;--accent2:#a7f3d0;--gold:#fcd38d}
-    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:radial-gradient(circle at 80% 0%,#18284a 0,transparent 34%),var(--bg);color:var(--text);font:16px/1.65 Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif}
-    a{color:inherit;text-decoration:none} a:hover{color:var(--accent)} .wrap{width:min(1120px,92%);margin:auto}
-    header{position:sticky;top:0;z-index:10;background:#0b1020df;backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+    :root{--bg:#f3f2ef;--panel:#ffffff;--panel2:#f6f8fa;--text:#1f2328;--muted:#59636e;--line:#d0d7de;--accent:#0a66c2;--accent2:#1a7f37;--gold:#9a6700;--purple:#8250df}
+    *{box-sizing:border-box} html{scroll-behavior:smooth;-webkit-text-size-adjust:100%} body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif;overflow-x:hidden;overflow-wrap:break-word}
+    a{color:inherit;text-decoration:none} a:hover{color:var(--accent);text-decoration:underline} a:focus-visible{outline:2px solid var(--accent);outline-offset:2px;border-radius:4px} .wrap{width:min(1120px,92%);margin:auto}
+    header{position:sticky;top:0;z-index:10;background:#ffffffeb;backdrop-filter:blur(14px);box-shadow:0 0 0 1px rgba(0,0,0,.08),0 2px 4px rgba(0,0,0,.08)}
     nav{height:70px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font-weight:800;letter-spacing:.3px}.brand span{color:var(--accent)}
     .navlinks{display:flex;gap:22px;color:var(--muted);font-size:.92rem}.menu{display:none}
     .hero{padding:92px 0 72px;display:grid;grid-template-columns:1.5fr .8fr;gap:48px;align-items:center}
     .eyebrow{color:var(--accent2);font-weight:700;text-transform:uppercase;letter-spacing:2px;font-size:.78rem}
     h1{font-size:clamp(2.6rem,6vw,4.8rem);line-height:1.05;letter-spacing:-2px;margin:18px 0}
-    h1 span{color:var(--accent)} .lead{font-size:1.15rem;color:var(--muted);max-width:680px}
-    .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{padding:11px 17px;border-radius:10px;border:1px solid var(--line);font-weight:700}.primary{background:var(--accent);color:#07111f;border-color:var(--accent)}.secondary{background:var(--panel)}
-    .hero-card{padding:25px;border:1px solid var(--line);background:linear-gradient(145deg,#172541,#10182a);border-radius:20px;box-shadow:0 20px 70px #0004}
+    h1 span{color:var(--accent)} .lead{font-size:1.15rem;color:var(--muted);max-width:none}
+    .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}.btn{padding:11px 17px;border-radius:10px;border:1px solid var(--line);font-weight:700}.primary{background:var(--accent);color:#fff;border-color:var(--accent)}.secondary{background:var(--panel)}
+    .hero-card{padding:25px;border:1px solid var(--line);background:var(--panel);border-radius:20px;box-shadow:0 1px 3px #0000001f}
     .hero-card h3{margin:0 0 14px}.focus{display:flex;gap:12px;padding:12px 0;border-top:1px solid var(--line)}.focus b{display:block}.focus small{color:var(--muted)}
-    section{padding:66px 0;border-top:1px solid #1e2a43}.section-head{margin-bottom:28px}.section-head p{color:var(--muted);max-width:720px}.kicker{color:var(--accent);font-weight:800;font-size:.78rem;letter-spacing:1.6px;text-transform:uppercase}
+    section{padding:66px 0;border-top:1px solid var(--line)}.section-head{margin-bottom:28px}.section-head p{color:var(--muted);max-width:none}.kicker{color:var(--accent);font-weight:800;font-size:.78rem;letter-spacing:1.6px;text-transform:uppercase}
     h2{font-size:clamp(1.8rem,4vw,2.7rem);line-height:1.15;margin:8px 0}
-    .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.card{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:23px}.card h3{margin:8px 0}.card p{color:var(--muted);margin:8px 0 14px}.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:14px}.tag{font-size:.78rem;padding:4px 9px;border-radius:20px;background:#1c2b47;color:#c7dcf5;border:1px solid #2b4166}
-    .status{font-size:.72rem;text-transform:uppercase;letter-spacing:.7px;font-weight:800;color:var(--accent2)}.status.planned{color:var(--gold)}.status.progress{color:#c4b5fd}
+    .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.card{background:var(--panel);border:1px solid #e0dfdc;border-radius:8px;padding:23px;box-shadow:0 0 0 1px #00000008,0 2px 4px #00000014;min-width:0}.card:hover{border-color:var(--accent);box-shadow:0 0 0 1px var(--accent),0 2px 6px #0a66c240}.card h3{margin:8px 0}.card p{color:var(--muted);margin:8px 0 14px}.tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:14px}.tag{font-size:.78rem;padding:4px 9px;border-radius:20px;background:var(--panel2);color:#33404d;border:1px solid var(--line)}
+    .status{font-size:.72rem;text-transform:uppercase;letter-spacing:.7px;font-weight:800;color:var(--accent2)}.status.planned{color:var(--gold)}.status.progress{color:var(--purple)}
     .three{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.skill{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:19px}.skill h3{margin:0 0 8px}.skill p{color:var(--muted);font-size:.94rem;margin:0}
     .timeline{display:grid;gap:12px}.item{padding:17px 20px;border-left:3px solid var(--accent);background:var(--panel);border-radius:0 12px 12px 0}.item p{color:var(--muted);margin:5px 0}
-    .callout{padding:25px;border:1px solid #35516b;background:linear-gradient(120deg,#14263b,#122b31);border-radius:18px}
+    .callout{padding:25px;border:1px solid #b6d4ef;background:#eef6fc;border-radius:18px}
     footer{padding:35px 0;color:var(--muted);border-top:1px solid var(--line);font-size:.9rem}.contact{display:flex;gap:12px;flex-wrap:wrap}
-    @media(max-width:760px){.hero{grid-template-columns:1fr;padding-top:60px}.grid,.three{grid-template-columns:1fr}.navlinks{display:none}.menu{display:block;color:var(--muted)}h1{letter-spacing:-1px}}
+    .lead,.section-head p,.card p,.skill p,.item p,.callout p,.callout,.hero-card small,.focus small,footer .wrap,.card .evidence,.card b+span{text-align:justify;text-justify:inter-word}
+    .contact .btn{display:inline-flex;align-items:center;gap:8px;background:var(--accent);color:#fff;border-color:var(--accent)}
+    .contact .btn:hover{color:#fff;background:#004182;text-decoration:none}
+    .contact .btn.secondary{background:var(--panel);color:var(--accent)}
+    .contact .btn.secondary:hover{background:#eef6fc;color:#004182}
+    @media(max-width:1000px){.three{grid-template-columns:repeat(2,1fr)}.hero{grid-template-columns:1fr;gap:32px;padding:64px 0 48px}.hero-card{max-width:560px}}
+    @media(max-width:760px){.grid{grid-template-columns:1fr}.navlinks{display:none}.menu{display:block;color:var(--muted);font-size:.92rem;white-space:nowrap}h1{letter-spacing:-1px}
+      nav{height:auto;min-height:64px;padding:12px 0;flex-wrap:wrap}.brand{font-size:.92rem;line-height:1.3}
+      section{padding:44px 0}.section-head{margin-bottom:20px}.three{grid-template-columns:1fr}
+      .actions .btn,.contact .btn{flex:1 1 160px;text-align:center;justify-content:center}}
+    @media(max-width:480px){.wrap{width:92%}h1{font-size:2.1rem;line-height:1.15}h2{font-size:1.6rem}.lead{font-size:1.02rem}
+      .card,.skill,.hero-card,.callout{padding:18px}.tag{font-size:.72rem}.menu{font-size:.85rem}.brand{font-size:.85rem}
+      .btn{padding:10px 14px}.focus{gap:10px}}
   </style>
 </head>
 <body>
 <header><div class="wrap"><nav>
-  <a class="brand" href="#">SHIVA<span>.</span></a>
-  <div class="navlinks"><a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#approach">Approach</a><a href="#contact">Contact</a></div>
+  <a class="brand" href="#">SHIVA SHANMUKHI MUKKALA<span></span></a>
+  <div class="navlinks"><a href="#about">About</a><a href="#projects">Projects</a><a href="#approach">Approach</a><a href="#contact">Contact</a></div>
   <a class="menu" href="#contact">Get in touch ↗</a>
 </nav></div></header>
 <main>
@@ -43,8 +55,8 @@
       <h1>Building reliable cloud platforms and <span>practical AI solutions.</span></h1>
       <p class="lead">I’m Shiva Mukkala. I work across cloud and DevOps engineering, and I’m developing practical AI solutions using Python, APIs, retrieval-augmented generation and agent-based workflows.</p>
       <div class="actions">
-        <a class="btn primary" href="#projects">Explore my projects ↓</a>
-        <a class="btn secondary" href="#contact">Contact me</a>
+        <a class="btn secondary" href="#projects">Explore my projects ↓</a>
+        <a class="btn primary" href="mailto:shivasmukkala@gmail.com?subject=Portfolio%20enquiry" title="Send Shiva an email">Contact me</a>
       </div>
     </div>
     <aside class="hero-card">
@@ -74,18 +86,6 @@
     </div>
   </div></section>
 
-  <section id="skills"><div class="wrap">
-    <div class="section-head"><div class="kicker">Technical toolkit</div><h2>Skills & technologies</h2><p>Grouped by engineering area. The list reflects a mix of hands-on experience and active development; it is not a claim of expert-level proficiency in every tool.</p></div>
-    <div class="three">
-      <div class="skill"><h3>☁️ Cloud & DevOps</h3><p>AWS, Azure, Linux, Docker, Git, GitHub Actions, CI/CD concepts, Terraform and Ansible learning, cloud networking and infrastructure fundamentals.</p></div>
-      <div class="skill"><h3>🧠 AI Engineering</h3><p>Python, FastAPI, LLM APIs, prompt design, RAG fundamentals, embeddings and vector-search concepts, Ollama, API testing and pytest.</p></div>
-      <div class="skill"><h3>🧩 Agentic AI & LLMOps</h3><p>Learning focus: LangGraph, OpenAI Agents SDK, MCP, multi-agent patterns, tool calling, human-in-the-loop controls, tracing and evaluation.</p></div>
-      <div class="skill"><h3>🔐 Security & Reliability</h3><p>DevSecOps concepts, secure configuration, least privilege, test automation, input validation, controlled AI actions and operational troubleshooting.</p></div>
-      <div class="skill"><h3>🛠️ Development</h3><p>Python, REST APIs, FastAPI, basic Flask, SQL/SQLite, Git workflows, structured documentation and automated tests.</p></div>
-      <div class="skill"><h3>📐 Consulting & Delivery</h3><p>Problem discovery, use-case assessment, solution options, PoC planning, architecture communication, technical documentation and adoption considerations.</p></div>
-    </div>
-  </div></section>
-
   <section id="approach"><div class="wrap">
     <div class="section-head"><div class="kicker">How I work</div><h2>From problem to demonstrable solution.</h2></div>
     <div class="timeline">
@@ -99,14 +99,24 @@
   <section id="contact"><div class="wrap">
     <div class="section-head"><div class="kicker">Contact</div><h2>Let’s discuss a practical technology challenge.</h2><p>I’m interested in opportunities across Cloud/DevOps Engineering, AI Engineering and AI Consulting / Adoption.</p></div>
     <div class="contact">
-      <!-- Replace the placeholder links below with your real contact details before publishing. -->
-      <a class="btn primary" href="mailto:REPLACE-WITH-YOUR-EMAIL">Email me</a>
-      <a class="btn secondary" href="https://github.com/REPLACE-WITH-YOUR-GITHUB" target="_blank" rel="noreferrer">GitHub ↗</a>
-      <a class="btn secondary" href="https://www.linkedin.com/in/REPLACE-WITH-YOUR-LINKEDIN" target="_blank" rel="noreferrer">LinkedIn ↗</a>
+      <a class="btn primary" href="mailto:shivasmukkala@gmail.com?subject=Portfolio%20enquiry" title="Send Shiva an email" aria-label="Email Shiva Mukkala">✉️ Email me</a>
+      <a class="btn secondary" href="https://github.com/shivasmukkala" target="_blank" rel="noreferrer" title="Open GitHub profile">GitHub ↗</a>
+      <a class="btn secondary" href="https://www.linkedin.com/in/shivasmukkala" target="_blank" rel="noreferrer" title="Open LinkedIn profile">LinkedIn ↗</a>
     </div>
-    <p style="color:var(--muted);font-size:.85rem;margin-top:16px">Before publishing: replace the email, GitHub and LinkedIn placeholders; add verified repository/demo links; remove any technology you cannot confidently discuss.</p>
-  </div></section>
+    </div></section>
 </main>
-<footer><div class="wrap">© <span id="year"></span> Shiva Mukkala · Cloud, DevOps & Applied AI <span style="float:right">Built as a lightweight, responsive static website.</span></div></footer>
-<script>document.getElementById('year').textContent=new Date().getFullYear();</script>
+<footer><div class="wrap">© <span id="year"></span> Shiva Mukkala. <i>All rights reserved.</i></div></footer>
+<script>
+  document.getElementById('year').textContent=new Date().getFullYear();
+  // On refresh, start at the top instead of restoring a partial scroll position.
+  if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+  window.addEventListener('load', function () {
+    var nav = performance.getEntriesByType('navigation')[0];
+    var isReload = nav && nav.type === 'reload';
+    if (isReload || !location.hash) {
+      if (location.hash) history.replaceState(null, '', location.pathname + location.search);
+      window.scrollTo({ top: 0, behavior: 'instant' });
+    }
+  });
+</script>
 </body></html>
